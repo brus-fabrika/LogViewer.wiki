@@ -1,1 +1,1 @@
-Welcome to the LogViewer wiki!
+Client-Server protocol specification
